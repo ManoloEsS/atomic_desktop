@@ -2,6 +2,22 @@
 // Machine-specific outputs live in ~/.config/niri/local.kdl.
 include "~/.config/niri/local.kdl"
 
+// copy to local.kdl
+// // Desktop output rules. Confirm with `niri msg outputs` after installation.
+// // These identifiers and modes describe the reference desktop hardware.
+// output "Micro-Star Int'l Co., Ltd. MAG 321UD E14 DE4M016800453" {
+//     mode "3840x2160@144.001"
+//     scale 1.25
+//     position x=0 y=0
+// }
+//
+// output "Microstep MSI MP273U PB4HN36901120" {
+//     mode "3840x2160@60.000"
+//     scale 1.50
+//     position x=-1440 y=-450
+//     transform "90"
+// }
+
 input {
     keyboard {
         repeat-rate 40

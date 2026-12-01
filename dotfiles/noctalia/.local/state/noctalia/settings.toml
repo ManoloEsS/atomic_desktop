@@ -1,0 +1,203 @@
+config_version = 20
+
+[audio]
+sound_volume = 0.89999997988343239
+
+[bar.default]
+end = [ "media", "tray", "bar", "notifications", "volume", "brightness", "battery", "bluetooth", "network", "bar_2" ]
+layer = "overlay"
+scale = 1.4500000141561031
+thickness = 30
+
+[brightness]
+sync_all_monitors = true
+
+[location]
+custom_schedule = true
+sunrise = "05:00"
+sunset = "21:00"
+
+[lockscreen]
+blur_intensity = 0.64999998547136784
+edge_smoothness = 0.28999999351799488
+transition_duration = 100
+
+[lockscreen_widgets]
+enabled = true
+schema_version = 2
+widget_order = [
+    "lockscreen-login-box@PB4HN36901120",
+    "lockscreen-login-box@DE4M016800453",
+    "lockscreen-widget-0000000000000001",
+    "lockscreen-widget-0000000000000002",
+    "lockscreen-widget-0000000000000003",
+    "lockscreen-widget-0000000000000004"
+]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@DE4M016800453"]
+    box_height = 70.0
+    box_width = 240.0
+    cx = 1536.0
+    cy = 864.0
+    output = "DE4M016800453"
+    placement_height = 1728.0
+    placement_width = 3072.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@DE4M016800453".settings]
+        background_color = "surface_container"
+        background_opacity = 0.0
+        background_radius = 0.0
+        center_password_text = true
+        input_opacity = 1.0
+        input_radius = 0.0
+        layout = "compact"
+        show_caps_lock = true
+        show_keyboard_layout = false
+        show_login_button = false
+        show_media = false
+        show_media_controls = true
+        show_password_reveal = false
+        show_session_buttons = false
+        show_unlock_hint = false
+        show_weather = false
+
+    [lockscreen_widgets.widget."lockscreen-login-box@PB4HN36901120"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 811.9998779296875
+    cy = 469.33334350585938
+    enabled = false
+    output = "PB4HN36901120"
+    placement_height = 2560.0
+    placement_width = 1440.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@PB4HN36901120".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000001]
+    box_height = 0.0
+    box_width = 0.0
+    cx = 105.0
+    cy = 64.5
+    output = "DE4M016800453"
+    placement_height = 1728.0
+    placement_width = 3072.0
+    rotation = 0.0
+    type = "clock"
+
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000002]
+    box_height = 0.0
+    box_width = 0.0
+    cx = 320.5
+    cy = 64.5
+    output = "DE4M016800453"
+    placement_height = 1728.0
+    placement_width = 3072.0
+    rotation = 0.0
+    type = "rylos/tailnet:desktop"
+
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000003]
+    box_height = 0.0
+    box_width = 0.0
+    cx = 64.674415588378906
+    cy = 228.44444274902344
+    enabled = false
+    output = "PB4HN36901120"
+    placement_height = 2560.0
+    placement_width = 1440.0
+    rotation = 0.0
+    type = "clock"
+
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000004]
+    box_height = 0.0
+    box_width = 0.0
+    cx = 172.46511840820312
+    cy = 223.11111450195312
+    enabled = false
+    output = "PB4HN36901120"
+    placement_height = 2560.0
+    placement_width = 1440.0
+    rotation = 0.0
+    type = "rylos/tailnet:desktop"
+
+[nightlight]
+temperature_night = 5800
+
+[osd.kinds]
+lock_keys = false
+
+[plugin_settings."ezio-noir/umbriel-submap"]
+enable_osd = true
+
+[plugins]
+enabled = [ "noctalia/timer", "davemhammer/tailscale", "rylos/tailnet", "ezio-noir/umbriel-submap" ]
+
+[shell.animation]
+speed = 2.0000000298023224
+
+[system.monitor]
+memory_poll_seconds = 0
+network_poll_seconds = 0
+
+[theme]
+builtin = "Noctalia"
+community_palette = "Tokyo Night Storm"
+mode = "dark"
+source = "community"
+wallpaper_scheme = "m3-content"
+
+[wallpaper.default]
+path = "/var/home/manoloess/.config/noctalia/wallpapers/shaded.png"
+
+[wallpaper.last]
+path = "/var/home/manoloess/.config/noctalia/wallpapers/shaded.png"
+
+[[wallpaper.favorite]]
+community_palette = "Tokyo Night Storm"
+palette_source = "community"
+path = "/var/home/manoloess/.config/noctalia/wallpapers/shaded.png"
+theme_mode = "dark"
+
+[[wallpaper.favorite]]
+community_palette = "Zenbones"
+palette_source = "community"
+path = "/var/home/manoloess/.config/noctalia/wallpapers/wp14156250.jpg"
+theme_mode = "dark"
+
+[weather]
+unit = "imperial"
+
+[widget.bar]
+show_idle_on_horizontal = false
+type = "noctalia/timer:bar"
+
+[widget.bar_2]
+hide_not_installed = true
+type = "rylos/tailnet:bar"
+
+[widget.tray]
+drawer = true
